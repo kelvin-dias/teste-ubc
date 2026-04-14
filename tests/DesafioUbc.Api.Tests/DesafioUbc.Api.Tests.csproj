@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <OutputType>Exe</OutputType>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.EntityFrameworkCore" Version="8.0.0" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.InMemory" Version="8.0.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="DesafioUbc.Api">
+      <HintPath>..\..\src\DesafioUbc.Api\bin\Debug\net8.0\DesafioUbc.Api.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+    <Reference Include="DesafioUbc.Nucleo">
+      <HintPath>..\..\src\DesafioUbc.Nucleo\bin\Debug\net8.0\DesafioUbc.Nucleo.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+  </ItemGroup>
+
+</Project>
